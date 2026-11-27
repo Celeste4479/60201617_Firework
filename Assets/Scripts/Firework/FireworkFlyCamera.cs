@@ -15,6 +15,12 @@ namespace Firework
         public Camera overviewCamera;
         public bool showHelp = true;
 
+        [Header("Scene starting view")]
+        public bool useStartingView;
+        public Vector3 startingPosition;
+        public Vector3 startingEulerAngles;
+        [Range(20f, 90f)] public float startingFieldOfView = 55f;
+
         Camera flyCamera;
         Vector3 homePosition;
         Quaternion homeRotation;
@@ -27,6 +33,21 @@ namespace Firework
         void OnEnable()
         {
             flyCamera = GetComponent<Camera>();
+            if (Application.isPlaying && useStartingView)
+            {
+                ApplyStartingView();
+                return;
+            }
+            homePosition = transform.position;
+            homeRotation = transform.rotation;
+            SyncAngles();
+        }
+
+        public void ApplyStartingView()
+        {
+            if (!flyCamera) flyCamera = GetComponent<Camera>();
+            transform.SetPositionAndRotation(startingPosition, Quaternion.Euler(startingEulerAngles));
+            flyCamera.fieldOfView = startingFieldOfView;
             homePosition = transform.position;
             homeRotation = transform.rotation;
             SyncAngles();
