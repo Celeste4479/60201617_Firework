@@ -1,0 +1,82 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9018cc9b61a4e5445a9e392af9e1ce4e, type: 3}
+  m_Name: Look_Night
+  m_EditorClassIdentifier: Assembly-CSharp::ConCat.Look.LookProfile
+  lightElevation: 35
+  lightAzimuth: 200
+  lightColor: {r: 0.55, g: 0.66, b: 1, a: 1}
+  lightIntensity: 0.35
+  shadowStrength: 0.7
+  ambientSky: {r: 0.08, g: 0.1, b: 0.2, a: 1}
+  ambientEquator: {r: 0.06, g: 0.07, b: 0.13, a: 1}
+  ambientGround: {r: 0.03, g: 0.03, b: 0.05, a: 1}
+  grassShadow: {r: 0.1, g: 0.12, b: 0.26, a: 1}
+  grassTint: {r: 0.7, g: 0.8, b: 1, a: 1}
+  grassBacklight: 0.3
+  grassGround: {r: 0.074709676, g: 0.14683636, b: 0.22769232, a: 1}
+  grassGroundAmount: 1
+  skyHorizon: {r: 0.27169973, g: 0.31330413, b: 0.436627, a: 1}
+  skyLow: {r: 0.2209163, g: 0.27169973, b: 0.3958812, a: 1}
+  skyHigh: {r: 0.17184407, g: 0.20598412, b: 0.33183, a: 1}
+  skyZenith: {r: 0.09985279, g: 0.12835401, b: 0.24780047, a: 1}
+  skyGround: {r: 0.18974826, g: 0.18974826, b: 0.27169973, a: 1}
+  skyLowHeight: 5
+  skyHighHeight: 18
+  skyZenithHeight: 50
+  skyHorizonAway: {r: 0.27169973, g: 0.31330413, b: 0.436627, a: 1}
+  skyLowAway: {r: 0.2209163, g: 0.27169973, b: 0.3958812, a: 1}
+  skyHighAway: {r: 0.17184407, g: 0.20598412, b: 0.33183, a: 1}
+  cloudLitAway: {r: 0.19648215, g: 0.21803811, b: 0.2705595, a: 1}
+  sunSideSpread: 1
+  sunGlow: {r: 0.27169973, g: 0.31330413, b: 0.42358282, a: 1}
+  sunGlowPower: 8
+  sunGlowHeight: 3
+  discColor: {r: 1.2381744, g: 1.2727687, b: 1.370351, a: 1}
+  discSize: 1.4
+  cloudLit: {r: 0.19648215, g: 0.21803811, b: 0.2705595, a: 1}
+  cloudShade: {r: 0.10436154, g: 0.12150397, b: 0.17231727, a: 1}
+  cloudCoverage: 0.35
+  cloudOpacity: 1
+  cloudLitAmount: 0
+  stars: 1.2
+  hazeSun: {r: 0.07, g: 0.09, b: 0.17, a: 1}
+  hazeAway: {r: 0.06, g: 0.08, b: 0.15, a: 1}
+  hazeSunGlow: {r: 0.04, g: 0.05, b: 0.08, a: 1}
+  hazeSunGlowPower: 8
+  hazeDensity: 0.001
+  hazeStart: 15
+  hazeHeightDensity: 0.0005
+  hazeHeightFalloff: 0.04
+  hazeBaseHeight: -30
+  hazeMaxOpacity: 0.9
+  windDirection: 60
+  windStrength: 0.6
+  windLean: 0.1
+  gustStrength: 0.15
+  gustSpeed: 0.5
+  gustSpacing: 20
+  windowGlow: 1
+  windowColor: {r: 1.5, g: 0.85, b: 0.38, a: 1}
+  lampIntensity: 3
+  postExposure: 0.2
+  contrast: 10
+  saturation: -5
+  colorFilter: {r: 1, g: 1, b: 1, a: 1}
+  splitShadows: {r: 0.38, g: 0.42, b: 0.62, a: 1}
+  splitHighlights: {r: 0.5, g: 0.52, b: 0.6, a: 1}
+  splitBalance: 0
+  bloomIntensity: 0.6
+  bloomThreshold: 0.9
+  bloomTint: {r: 0.7, g: 0.8, b: 1, a: 1}
+  vignette: 0.35
+  vignetteColor: {r: 0, g: 0, b: 0, a: 1}
