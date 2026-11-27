@@ -11,7 +11,7 @@ namespace Firework.EditorTools
         public override void OnInspectorGUI()
         {
             DrawDefaultInspector();
-            EditorGUILayout.HelpBox("얼음 → 금빛 별 → 분홍 꽃잎 → 보라 고리 순서로 반복합니다. 개별 불꽃에서 폭발 높이와 상승 시간을 조절할 수 있습니다.", MessageType.Info);
+            EditorGUILayout.HelpBox("위 목록 순서대로 한 발씩 발사하고 반복합니다. 개별 불꽃에서 폭발 높이와 상승 시간을 조절할 수 있습니다.", MessageType.Info);
             using (new EditorGUILayout.HorizontalScope())
             {
                 if (GUILayout.Button("순차 불꽃놀이 미리보기")) StartPreview((FireworkShow)target);
